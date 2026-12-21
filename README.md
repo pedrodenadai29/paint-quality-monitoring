@@ -1,16 +1,37 @@
 # Paint Quality Monitoring
 
+![Python](https://img.shields.io/badge/Python-16324F?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-096B66?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-365B89?style=flat-square)
+
 [Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/paint-quality-monitoring/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
 ## Overview
 
 Local Python tool for recording industrial paint measurements by vehicle and shift, reviewing historical trends and generating quality charts. The public example data are synthetic.
 
+## Worked example
+
+The chart distinguishes a target band from wider reference limits. Interpretation depends on the process scale.
+
+| Scenario | How to read it |
+| --- | --- |
+| Reading of 73 | Within the 70–90 reference limits but below the 75–85 target band. |
+| Reading of 92 | Above the upper reference. Check the measurement and adjacent readings on that shift. |
+
 ## Is a reading isolated or part of a trend?
 
 1. Choose the shift and record the vehicle measurement. Day and night shifts have separate TXT histories.
 2. Generate the shift chart and locate peaks and lows. Inspect adjacent vehicles to distinguish a single outlier from a sustained deviation.
 3. The file stores numbers without units. Confirm the measurement scale and configured limits before interpreting the chart.
+
+## Workflow
+
+```mermaid
+flowchart TD
+    A["Reading"] --> B["Day TXT"]
+    A --> C["Night TXT"]
+    B --> D["Day chart"]
+    C --> E["Night chart"]
+```
 
 **Explore the code** · [PINTURA-DIA-E-NOITE.py](PINTURA-DIA-E-NOITE.py)
 
@@ -19,10 +40,6 @@ Local Python tool for recording industrial paint measurements by vehicle and shi
 - Interactive measurement entry and removal; separate day/night TXT histories.
 - Vehicle-level time series, peak/low markers, reference limits and ideal ranges.
 - 600-DPI PNG charts for each shift.
-
-## Visual demonstration
-
-The script generates real charts locally from synthetic TXT inputs. No reviewed screenshot is currently included.
 
 ## Technology stack
 
@@ -46,5 +63,3 @@ The configured reference limits are 70 and 90, with an ideal range of 75–85 an
 ## Project documentation
 
 [Main script](PINTURA-DIA-E-NOITE.py) · [Day sample](DADOS-PINTURA-DIA.txt) · [Night sample](DADOS-PINTURA-NOITE.txt) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
-
-For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
