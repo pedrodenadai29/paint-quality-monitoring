@@ -8,6 +8,12 @@
 
 Ferramenta Python de análise de qualidade para registrar medições de pintura por veículo e turno, manter históricos separados para dia e noite e gerar gráficos de evolução com limites e faixas de referência. A publicação utiliza dados sintéticos de demonstração.
 
+## Demonstração visual
+
+![Gráfico do turno diurno com três séries de veículos e faixas de referência](docs/demo-preview.jpg)
+
+O script gerou este gráfico a partir do TXT diurno de exemplo. As nove medições estão na faixa ideal de 75 a 85. As linhas tracejadas indicam os limites configurados.
+
 ## Exemplo ilustrativo
 
 O gráfico distingue uma faixa ideal de limites de referência mais amplos. A leitura depende da escala definida para o processo.

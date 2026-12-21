@@ -8,6 +8,12 @@
 
 Local Python tool for recording industrial paint measurements by vehicle and shift, reviewing historical trends and generating quality charts. The public example data are synthetic.
 
+## Visual demonstration
+
+![Day shift paint chart with three vehicle series and reference bands](docs/demo-preview.jpg)
+
+The script generated this chart from the sample day-shift TXT. All nine readings fall within the 75–85 target band. The dashed lines show the configured limits.
+
 ## Worked example
 
 The chart distinguishes a target band from wider reference limits. Interpretation depends on the process scale.
