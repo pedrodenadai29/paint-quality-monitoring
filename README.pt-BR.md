@@ -6,6 +6,14 @@
 
 Ferramenta Python de análise de qualidade para registrar medições de pintura por veículo e turno, manter históricos separados para dia e noite e gerar gráficos de evolução com limites e faixas de referência. A publicação utiliza dados sintéticos de demonstração.
 
+## Uma medição isolada ou uma tendência?
+
+1. Escolha o turno e registre a medição do veículo. Os turnos diurno e noturno mantêm históricos TXT separados.
+2. Gere o gráfico do turno e localize os picos e vales. Observe os veículos vizinhos para distinguir um ponto isolado de uma sequência fora da faixa.
+3. O arquivo guarda números sem unidade. Confirme a escala da medição e os limites configurados antes de interpretar o gráfico.
+
+**Para explorar o código** · [PINTURA-DIA-E-NOITE.py](PINTURA-DIA-E-NOITE.py)
+
 ## Funcionalidades
 
 - Registro manual de medições no terminal.
@@ -72,6 +80,6 @@ Pressione Enter sem digitar uma linha para encerrar a entrada do turno DIA e ava
 
 O código rotula os valores de pico e vale com o símbolo `%`, mas os TXT armazenam somente um número, sem unidade física. Confirme a unidade e a interpretação da métrica antes de tratar os limites como micrômetros ou outro padrão metrológico. As faixas são parâmetros do script, não uma validação automática de conformidade.
 
-## Dados e publicação — 13/12/2026
+## Dados e publicação
 
 Os arquivos de entrada versionados são exemplos sintéticos. Imagens, PDFs e planilhas operacionais anteriores foram retirados da árvore atual. Faça uma cópia dos TXT antes de editar ou substituir a base; para dados reais autorizados, configure uma pasta local fora do Git. A remoção da versão atual **não remove cópias dos commits antigos**; a auditoria de histórico registra essa pendência separadamente.
