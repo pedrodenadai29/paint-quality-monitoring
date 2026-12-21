@@ -6,6 +6,14 @@
 
 Local Python tool for recording industrial paint measurements by vehicle and shift, reviewing historical trends and generating quality charts. The public example data are synthetic.
 
+## Is a reading isolated or part of a trend?
+
+1. Choose the shift and record the vehicle measurement. Day and night shifts have separate TXT histories.
+2. Generate the shift chart and locate peaks and lows. Inspect adjacent vehicles to distinguish a single outlier from a sustained deviation.
+3. The file stores numbers without units. Confirm the measurement scale and configured limits before interpreting the chart.
+
+**Explore the code** · [PINTURA-DIA-E-NOITE.py](PINTURA-DIA-E-NOITE.py)
+
 ## Features
 
 - Interactive measurement entry and removal; separate day/night TXT histories.
@@ -39,4 +47,4 @@ The configured reference limits are 70 and 90, with an ideal range of 75–85 an
 
 [Main script](PINTURA-DIA-E-NOITE.py) · [Day sample](DADOS-PINTURA-DIA.txt) · [Night sample](DADOS-PINTURA-NOITE.txt) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
+For configuration details and limitations in Portuguese, see [README.pt-BR.md](README.pt-BR.md).
