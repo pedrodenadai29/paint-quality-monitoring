@@ -1,16 +1,37 @@
 # Monitoramento da Qualidade da Pintura
 
+![Python](https://img.shields.io/badge/Python-16324F?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-096B66?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-365B89?style=flat-square)
+
 **Demonstração:** Script Python local com exemplos TXT sintéticos.
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/paint-quality-monitoring/actions)
+[English](README.md) · [GitHub Actions](https://github.com/pedrodenadai29/paint-quality-monitoring/actions)
 
 Ferramenta Python de análise de qualidade para registrar medições de pintura por veículo e turno, manter históricos separados para dia e noite e gerar gráficos de evolução com limites e faixas de referência. A publicação utiliza dados sintéticos de demonstração.
+
+## Exemplo ilustrativo
+
+O gráfico distingue uma faixa ideal de limites de referência mais amplos. A leitura depende da escala definida para o processo.
+
+| Situação | Como interpretar |
+| --- | --- |
+| Leitura 73 | Entre os limites de 70 e 90, mas abaixo da faixa ideal de 75 a 85. |
+| Leitura 92 | Acima da referência superior. Confira a medição e a sequência do turno. |
 
 ## Uma medição isolada ou uma tendência?
 
 1. Escolha o turno e registre a medição do veículo. Os turnos diurno e noturno mantêm históricos TXT separados.
 2. Gere o gráfico do turno e localize os picos e vales. Observe os veículos vizinhos para distinguir um ponto isolado de uma sequência fora da faixa.
 3. O arquivo guarda números sem unidade. Confirme a escala da medição e os limites configurados antes de interpretar o gráfico.
+
+## Fluxo de trabalho
+
+```mermaid
+flowchart TD
+    A["Medição"] --> B["TXT diurno"]
+    A --> C["TXT noturno"]
+    B --> D["Gráfico diurno"]
+    C --> E["Gráfico noturno"]
+```
 
 **Para explorar o código** · [PINTURA-DIA-E-NOITE.py](PINTURA-DIA-E-NOITE.py)
 
